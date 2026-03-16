@@ -1,0 +1,21 @@
+entero n, a, b, c, i
+
+inicio
+    escriba "Cuantos numeros desea ver de Fibonacci: "
+    lea n
+
+    a <- 0
+    b <- 1
+    i <- 1
+
+    mientras(i <= n) haga
+        escriba a
+        llamar nueva_linea
+
+        c <- a + b
+        a <- b
+        b <- c
+
+        i <- i + 1
+    fin mientras
+fin

@@ -1,0 +1,41 @@
+entero aprobados, reprobados, cantidad, i
+real nota1, nota2, nota3, promedio, sumaPromedio
+
+inicio
+    aprobados <- 0
+    reprobados <- 0
+    sumaPromedio <- 0
+
+    escriba "Cantidad de estudiantes: "
+    lea cantidad
+
+    i <- 1
+
+    mientras(i <= cantidad) haga
+
+        escriba "Nota 1: "
+        lea nota1
+
+        escriba "Nota 2: "
+        lea nota2
+
+        escriba "Nota 3: "
+        lea nota3
+
+        promedio <- (nota1 + nota2 + nota3) / 3
+
+        sumaPromedio <- sumaPromedio + promedio
+
+        si(promedio >= 3) entonces
+            aprobados <- aprobados + 1
+        sino
+            reprobados <- reprobados + 1
+        fin si
+
+        i <- i + 1
+    fin mientras
+
+    escriba "Aprobados: ", aprobados
+    escribir "Reprobados: ", reprobados
+    escribir "Promedio del grupo: ", sumaPromedio / cantidad
+fin

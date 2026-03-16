@@ -1,0 +1,21 @@
+entero secreto, intento
+
+inicio
+    secreto <- 50
+    intento <- 0
+
+    mientras(intento <> secreto) haga
+        escriba "Ingrese un numero entre 1 y 100: "
+        lea intento
+
+        si(intento > secreto) entonces
+            escriba "El numero secreto es menor"
+        sino
+            si(intento < secreto) entonces
+                escriba "El numero secreto es mayor"
+            fin si
+        fin si
+    fin mientras
+
+    escriba "Correcto! Adivinaste el numero"
+fin
