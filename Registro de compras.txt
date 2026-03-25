@@ -1,0 +1,27 @@
+inicio 
+    Definir valorCompra, descuento, total Como Real
+    Definir opcion Como Caracter
+
+    opcion <- "S"
+
+    Mientras opcion = "S" Hacer
+        Escribir "Ingrese el valor de la compra:"
+        Leer valorCompra
+
+        Si valorCompra > 1000 Entonces
+            descuento <- valorCompra * 0.05
+        SiNo
+            descuento <- 0
+        FinSi
+
+        total <- valorCompra - descuento
+
+        Escribir "Descuento aplicado: ", descuento
+        Escribir "Total a pagar: ", total
+
+        Escribir "¿Desea registrar otra compra? (S/N):"
+        Leer opcion
+    FinMientras
+
+    Escribir "Fin del programa"
+FinProceso

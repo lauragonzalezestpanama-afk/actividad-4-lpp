@@ -1,0 +1,52 @@
+inicio 
+    definir usuarioCorrecto = "admin"
+    definir claveCorrecta = "1234"
+    definir intententos = 0 
+
+    mientras intentos <3 hacer 
+     escriba "ingrese usuario :"
+     lea usuario 
+
+     escriba "ingrese clave"
+     lea clave 
+    si usuario = usuarioCorrecto Y clave = claveCorrecta entonces 
+     escriba "acceso concedio "
+     terminar
+    si no 
+      escriba "datos incorrectos" 
+      intentos = intentos +1 
+    finSi 
+finMientras 
+    escriba "acceso bloqueado"
+fin 
+
+
+corrección código 
+
+inicio 
+    Definir usuarioCorrecto, claveCorrecta, usuario, clave Como Cadena
+    Definir intentos Como Entero
+
+    usuarioCorrecto <- "admin"
+    claveCorrecta <- "1234"
+    intentos <- 0
+
+    Mientras intentos < 3 Hacer
+        Escribir "Ingrese usuario:"
+        Leer usuario
+
+        Escribir "Ingrese clave:"
+        Leer clave
+
+        Si usuario = usuarioCorrecto Y clave = claveCorrecta Entonces
+            Escribir "Acceso concedido"
+            intentos <- 4
+            FinProceso
+        SiNo
+            Escribir "Datos incorrectos"
+            intentos <- intentos + 1
+        FinSi
+    FinMientras
+
+    Escribir "Acceso bloqueado"
+FinProceso

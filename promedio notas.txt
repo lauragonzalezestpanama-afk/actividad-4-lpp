@@ -1,0 +1,44 @@
+inicio 
+   definir nota1,nota2,nota3, promedio 
+
+   escriba "ingrese nota 1:"
+    lea nota1
+
+   escribir  "ingrese nota 2:"
+    lea nota2
+
+   escribir "nota 3:"
+   lea nota3
+
+   promedio = (nota1 + nota2 + nota3)/3 
+
+    si promedio >=3.5 entonces 
+   escriba "aprueba con:",promedio 
+  si no
+   escriba "reprueba con:",promedio 
+  FinSi
+Fin 
+
+correcion código 
+
+ inicio
+
+ Definir nota1, nota2, nota3, promedio Como Real
+
+    Escribir "Ingrese nota 1:"
+    Leer nota1
+
+    Escribir "Ingrese nota 2:"
+    Leer nota2
+
+    Escribir "Ingrese nota 3:"
+    Leer nota3
+
+    promedio <- (nota1 + nota2 + nota3) / 3
+
+    Si promedio >= 3.5 Entonces
+        Escribir "Aprueba con: ", promedio
+    SiNo
+        Escribir "Reprueba con: ", promedio
+    FinSi
+FinProceso
